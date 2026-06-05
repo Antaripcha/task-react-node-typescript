@@ -244,5 +244,4 @@ Serve `client/dist` with nginx or any static host. Point `/api` to the Node serv
 - Pagination (8 per page) and client-side search in the student list
 
 ---
-
 <!-- *Built as a full-stack TypeScript assessment submission.* -->
